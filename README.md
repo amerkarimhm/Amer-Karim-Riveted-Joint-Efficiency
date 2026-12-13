@@ -36,6 +36,7 @@ which is 53.33 per cent here, so the joint is limited by rivet shear at 41.89 pe
 - Static strength only. No fatigue, no slip, no friction between the plates carrying load, and no allowance for a rivet that does not fill its hole.
 - The stresses are inputs. The page does not look up an allowable stress for a given steel, and it does not apply a factor of safety.
 - No edge distance and no bearing check on the plate behind the rivet; those are separate checks the page leaves out.
+- An efficiency above 100 per cent means that mode is stronger than the solid plate and so cannot be the one that fails; the page prints it as it comes out and names the weakest mode, which is the answer that matters.
 - Efficiency is a strength ratio, not a weight ratio. The page does not weigh the joint or compare riveting with welding on cost.
 
 ## Run it
